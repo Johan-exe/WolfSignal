@@ -2,7 +2,7 @@
 
 《明日方舟：终末地》非官方 Windows 托盘工具。通过本地画面识别，在狼血达到 16 层和增益结束时显示短暂的无声动画。
 
-## [下载最新 Windows 版](https://github.com/Johan-exe/WolfSignal/releases/latest/download/WolfSignal-v1.0.0-Windows.zip)
+## [下载最新 Windows 版](https://github.com/Johan-exe/WolfSignal/releases/latest)
 
 1. 完整解压 ZIP，保留三张图片与 Signal.exe 在同一文件夹。
 2. 双击 Signal.exe，在任务栏通知区域或隐藏图标中找到红兜帽头像。
@@ -12,7 +12,6 @@
 ## 选择持有者
 
 默认按洛茜头像定位，假定她装备了狼之绯。若武器由其他干员持有，请选择「指定位置」，最多同时跟踪三人。换队后请核对位置。
-
 - 键鼠模式按从左到右排列。
 - 手柄模式按左、上、右、下排列。
 - 多人提醒会显示槽位号。打开「显示设置」可以拖动定位和调整大小。
